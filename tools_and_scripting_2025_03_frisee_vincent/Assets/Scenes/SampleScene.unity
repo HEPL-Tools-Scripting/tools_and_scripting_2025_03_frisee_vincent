@@ -152,9 +152,56 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 636335296}
+  - {fileID: 376112333}
   - {fileID: 449658356}
   - {fileID: 1067502940}
-  - {fileID: 1778076109}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &152202142
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 152202144}
+  - component: {fileID: 152202143}
+  m_Layer: 0
+  m_Name: Movement Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &152202143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 152202142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab6795cffb8da394ebac417735df42f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _agent1: {fileID: 1852620299}
+  _agent2: {fileID: 1868745319}
+  _obstacle: {fileID: 1778076110}
+--- !u!4 &152202144
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 152202142}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.31213188, y: -13.557554, z: 11.354233}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &376112329
@@ -170,7 +217,7 @@ GameObject:
   - component: {fileID: 376112331}
   - component: {fileID: 376112330}
   m_Layer: 0
-  m_Name: Monolithe
+  m_Name: Mur 4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -255,12 +302,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 376112329}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 10.97, y: 0.36, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 23.212845}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 20258295}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &449658352
 GameObject:
@@ -822,13 +869,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 963194225}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: -10}
+  m_LocalRotation: {x: 0.6723221, y: -0, z: -0, w: 0.7402589}
+  m_LocalPosition: {x: 0, y: 23.34, z: -2.6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 84.493, y: 0, z: 0}
 --- !u!1 &1067502936
 GameObject:
   m_ObjectHideFlags: 0
@@ -948,7 +995,7 @@ GameObject:
   - component: {fileID: 1778076106}
   - component: {fileID: 1778076110}
   m_Layer: 0
-  m_Name: Mur 4
+  m_Name: Pillier
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1034,11 +1081,11 @@ Transform:
   m_GameObject: {fileID: 1778076105}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 5.2, z: 0}
+  m_LocalPosition: {x: 0, y: -0.18, z: 0}
   m_LocalScale: {x: 1, y: 10.197878, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 20258295}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!208 &1778076110
 NavMeshObstacle:
@@ -1070,7 +1117,7 @@ GameObject:
   - component: {fileID: 1852620295}
   - component: {fileID: 1852620299}
   m_Layer: 2
-  m_Name: Capsule
+  m_Name: Joueur 1
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1200,7 +1247,7 @@ GameObject:
   - component: {fileID: 1868745315}
   - component: {fileID: 1868745319}
   m_Layer: 2
-  m_Name: Capsule (1)
+  m_Name: Joueur 2
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1323,6 +1370,7 @@ SceneRoots:
   - {fileID: 963194228}
   - {fileID: 705507995}
   - {fileID: 798540117}
-  - {fileID: 376112333}
+  - {fileID: 1778076109}
   - {fileID: 20258295}
   - {fileID: 516610502}
+  - {fileID: 152202144}
