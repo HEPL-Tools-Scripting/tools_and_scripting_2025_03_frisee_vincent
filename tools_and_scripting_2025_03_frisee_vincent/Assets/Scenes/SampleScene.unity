@@ -256,7 +256,7 @@ Transform:
   m_GameObject: {fileID: 376112329}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 11.41, y: 0.36, z: 0}
+  m_LocalPosition: {x: 10.97, y: 0.36, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 23.212845}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -361,7 +361,7 @@ Transform:
   m_GameObject: {fileID: 449658352}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.70458925, z: -0, w: 0.7096154}
-  m_LocalPosition: {x: -0.3, y: 0.36, z: 10.94}
+  m_LocalPosition: {x: -0.3, y: 0.36, z: 10.48}
   m_LocalScale: {x: 1, y: 1, z: 22.184286}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -499,7 +499,7 @@ Transform:
   m_GameObject: {fileID: 636335292}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -11.45, y: 0.36, z: 0}
+  m_LocalPosition: {x: -10.98, y: 0.36, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 23.212845}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -611,6 +611,7 @@ GameObject:
   - component: {fileID: 798540116}
   - component: {fileID: 798540115}
   - component: {fileID: 798540114}
+  - component: {fileID: 798540118}
   m_Layer: 0
   m_Name: Sol
   m_TagString: Untagged
@@ -705,6 +706,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &798540118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 798540113}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_AgentTypeID: 0
+  m_CollectObjects: 0
+  m_Size: {x: 10, y: 10, z: 10}
+  m_Center: {x: 0, y: 2, z: 0}
+  m_LayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_UseGeometry: 0
+  m_DefaultArea: 0
+  m_GenerateLinks: 0
+  m_IgnoreNavMeshAgent: 1
+  m_IgnoreNavMeshObstacle: 1
+  m_OverrideTileSize: 0
+  m_TileSize: 256
+  m_OverrideVoxelSize: 0
+  m_VoxelSize: 0.16666667
+  m_MinRegionArea: 2
+  m_NavMeshData: {fileID: 23800000, guid: d8650515e7971bd4493bb750357f2be3, type: 2}
+  m_BuildHeightMesh: 0
 --- !u!1 &963194225
 GameObject:
   m_ObjectHideFlags: 0
@@ -896,7 +928,7 @@ Transform:
   m_GameObject: {fileID: 1067502936}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.70458925, z: -0, w: 0.7096154}
-  m_LocalPosition: {x: -0.14, y: 0.36, z: -10.66}
+  m_LocalPosition: {x: -0.14, y: 0.36, z: -10.63}
   m_LocalScale: {x: 1, y: 1, z: 22.184286}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -914,6 +946,7 @@ GameObject:
   - component: {fileID: 1778076108}
   - component: {fileID: 1778076107}
   - component: {fileID: 1778076106}
+  - component: {fileID: 1778076110}
   m_Layer: 0
   m_Name: Mur 4
   m_TagString: Untagged
@@ -1001,12 +1034,28 @@ Transform:
   m_GameObject: {fileID: 1778076105}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 5.43, z: 0}
+  m_LocalPosition: {x: 0, y: 5.2, z: 0}
   m_LocalScale: {x: 1, y: 10.197878, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 20258295}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &1778076110
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778076105}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.305, y: 0.515, z: 0.305}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1852620294
 GameObject:
   m_ObjectHideFlags: 0
@@ -1019,6 +1068,7 @@ GameObject:
   - component: {fileID: 1852620297}
   - component: {fileID: 1852620296}
   - component: {fileID: 1852620295}
+  - component: {fileID: 1852620299}
   m_Layer: 2
   m_Name: Capsule
   m_TagString: Player
@@ -1108,12 +1158,34 @@ Transform:
   m_GameObject: {fileID: 1852620294}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 9.16, y: 1.25, z: 0}
+  m_LocalPosition: {x: 7.88, y: 1.25, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 516610502}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!195 &1852620299
+NavMeshAgent:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1852620294}
+  m_Enabled: 1
+  m_AgentTypeID: 0
+  m_Radius: 0.5
+  m_Speed: 3.5
+  m_Acceleration: 8
+  avoidancePriority: 50
+  m_AngularSpeed: 120
+  m_StoppingDistance: 0
+  m_AutoTraverseOffMeshLink: 1
+  m_AutoBraking: 1
+  m_AutoRepath: 1
+  m_Height: 2
+  m_BaseOffset: 1
+  m_WalkableMask: 4294967295
+  m_ObstacleAvoidanceType: 4
 --- !u!1 &1868745314
 GameObject:
   m_ObjectHideFlags: 0
@@ -1126,6 +1198,7 @@ GameObject:
   - component: {fileID: 1868745317}
   - component: {fileID: 1868745316}
   - component: {fileID: 1868745315}
+  - component: {fileID: 1868745319}
   m_Layer: 2
   m_Name: Capsule (1)
   m_TagString: Player
@@ -1221,6 +1294,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 516610502}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!195 &1868745319
+NavMeshAgent:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1868745314}
+  m_Enabled: 1
+  m_AgentTypeID: 0
+  m_Radius: 0.5
+  m_Speed: 3.5
+  m_Acceleration: 8
+  avoidancePriority: 50
+  m_AngularSpeed: 120
+  m_StoppingDistance: 0
+  m_AutoTraverseOffMeshLink: 1
+  m_AutoBraking: 1
+  m_AutoRepath: 1
+  m_Height: 2
+  m_BaseOffset: 1
+  m_WalkableMask: 4294967295
+  m_ObstacleAvoidanceType: 4
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
